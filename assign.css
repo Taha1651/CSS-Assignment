@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+}
+
+.nav {
+    background-color: black;
+    padding: 20px 20px;
+}
+
+.nav ul {
+    width: 300px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.nav li {
+    display: inline;
+    margin-left: 5px;
+    padding: 5px 5px;
+}
+
+.nav li>a {
+    color: white
+}
+
+.logo {
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    padding: 0;
+    height: 60px;
+    width: auto;
+    object-fit: contain;
+    margin-bottom: -45px;
+}
+
+.avator-image {
+    width: 50%;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: -40px;
+}
+
+.nav ul a:hover {
+    color: rgba(0, 179, 255, 0.753);
+}
+
+.banner-image {
+    height: auto;
+    width: 100%;
+}
+
+.avator {
+    margin-left: 90%;
+    display: flex;
+    padding-bottom: -30px;
+}
+
+.h2:hover{
+    color: rgba(0, 179, 255, 0.753);
+}
+
+.h2 {
+    font-size: 26px;
+    color: black;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
